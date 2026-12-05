@@ -1,21 +1,33 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>K&#x27;Nai Beauty Supply &amp; Salon</title>
 <style>
 :root{--c1:#4a2a5e;--c2:#efe3f6}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fffdf9}
 .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 64px;background:#fff;border-bottom:1px solid #eee}
+.serif{font-family:Georgia,serif}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 64px;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid #eee}
+nav .brand{display:flex;align-items:center;gap:12px;min-width:0}
+.logoimg{height:44px;width:auto;max-width:140px;object-fit:contain}
 nav .logo{font-size:24px;font-weight:700;color:var(--c1)}
-nav .links{display:flex;gap:28px;font-size:15px;color:#555}
-nav .btn{background:var(--c1);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px}
+nav .links{display:flex;gap:28px;font-size:15px}
+nav .links a{color:#555;text-decoration:none}
+.btn,.cta{background:var(--c1);color:#fff;border-radius:999px;text-decoration:none;display:inline-block}
+nav .btn{padding:10px 20px;font-size:14px}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:72px 64px;background:linear-gradient(135deg,var(--c2),#fff 70%)}
-.hero h1{font-size:54px;line-height:1.05;color:var(--c1);margin-bottom:18px}
-.hero p{font-size:19px;color:#444;margin-bottom:28px;line-height:1.5}
-.hero .cta{display:inline-block;background:var(--c1);color:#fff;padding:16px 30px;border-radius:999px;font-size:17px}
+.hero h1{font-size:54px;line-height:1.05;color:var(--c1);margin-bottom:12px}
+.hero .tag{font-size:22px;color:#333;margin-bottom:12px;font-style:italic}
+.hero p{font-size:18px;color:#444;margin-bottom:28px;line-height:1.5}
+.hero .cta{padding:16px 30px;font-size:17px}
 .loc{display:inline-block;margin-bottom:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--c1);opacity:.8}
-.art{height:380px;border-radius:28px;background:radial-gradient(circle at 30% 30%,#fff 0 18%,transparent 19%),radial-gradient(circle at 75% 65%,var(--c2) 0 26%,transparent 27%),linear-gradient(160deg,var(--c1),#000a);box-shadow:0 30px 60px -25px #0006;position:relative}
+.art{height:400px;border-radius:28px;background:radial-gradient(circle at 30% 30%,#fff 0 18%,transparent 19%),radial-gradient(circle at 75% 65%,var(--c2) 0 26%,transparent 27%),linear-gradient(160deg,var(--c1),#000a);box-shadow:0 30px 60px -25px #0006;position:relative;overflow:hidden}
+.art.photo{background:#ddd}
+.art img{width:100%;height:100%;object-fit:cover;display:block}
 .art span{position:absolute;bottom:18px;left:22px;color:#fffc;font-size:13px}
+.info{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:center;padding:22px 64px;background:var(--c1);color:#fff}
+.info div{display:flex;gap:10px;font-size:15px}
+.info b{opacity:.75;font-weight:600}
 section{padding:64px}
 h2{font-size:34px;color:var(--c1);margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -23,38 +35,52 @@ h2{font-size:34px;color:var(--c1);margin-bottom:28px}
 .card .dot{width:44px;height:44px;border-radius:12px;background:var(--c2);margin-bottom:16px}
 .card h3{font-size:20px;margin-bottom:8px}
 .card p{color:#666;font-size:15px;line-height:1.5}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
+.about p{font-size:18px;line-height:1.7;color:#333;max-width:760px}
 .why{background:var(--c2)}
 .why ul{list-style:none;display:grid;gap:12px;font-size:19px}
 .why li:before{content:"\2713  ";color:var(--c1);font-weight:700}
 .contact{text-align:center}
 .contact p{font-size:18px;color:#444;margin-bottom:20px}
-footer{padding:20px;text-align:center;font-size:12px;color:#888;border-top:1px solid #eee}
+.contact .cta{padding:14px 28px}
+footer{padding:20px 20px 90px;text-align:center;font-size:12px;color:#888;border-top:1px solid #eee}
+.mcta{display:none}
 html,body{overflow-x:hidden}
 h1,h2,h3,.logo{overflow-wrap:break-word}
 @media (max-width:860px){
-nav{padding:14px 20px;gap:12px}
+nav{padding:12px 20px;gap:12px}
 nav .links{display:none}
 nav .logo{font-size:20px;line-height:1.2;min-width:0}
+.logoimg{height:36px}
 nav .btn{flex-shrink:0;padding:9px 16px;font-size:13px}
-.hero{grid-template-columns:1fr;gap:28px;padding:40px 20px}
+.hero{grid-template-columns:1fr;gap:28px;padding:36px 20px}
 .hero h1{font-size:38px}
+.hero .tag{font-size:19px}
 .hero p{font-size:17px}
-.art{height:220px}
+.art{height:240px}
+.info{padding:18px 20px;flex-direction:column;align-items:flex-start;gap:8px}
 section{padding:44px 20px}
 h2{font-size:28px;margin-bottom:20px}
 .grid{grid-template-columns:1fr;gap:14px}
+.gal{grid-template-columns:1fr 1fr;gap:8px}
 .card{padding:22px}
 .why ul{font-size:17px}
 .contact p{font-size:16px;overflow-wrap:anywhere}
+.mcta{display:block;position:fixed;left:16px;right:16px;bottom:16px;z-index:6;text-align:center;padding:15px;font-size:16px;box-shadow:0 10px 30px -8px #0008}
 }
 </style></head><body>
-<nav class="sans"><div class="logo" style="font-family:Georgia,serif">K&#x27;Nai Beauty Supply &amp; Salon</div>
-<div class="links"><span>Services</span><span>Gallery</span><span>About</span><span>Contact</span></div>
-<div class="btn">Book an appointment</div></nav>
-<div class="hero"><div><span class="loc">Bowling Green, KY</span><h1>K&#x27;Nai Beauty Supply &amp; Salon</h1><p class="sans">Look good, feel even better. Easy online booking, real photos of your work, and everything customers need in one place.</p>
-<span class="cta sans">Book an appointment</span></div><div class="art"><span class="sans">Your best photos go here</span></div></div>
-<section class="sans"><h2 style="font-family:Georgia,serif">What we offer</h2><div class="grid"><div class="card"><div class="dot"></div><h3>Cuts &amp; styling</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Color &amp; highlights</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Treatments &amp; special occasions</h3><p>Tell customers what's included and how to book.</p></div></div></section>
+<nav class="sans"><div class="brand"><div class="logo serif">K&#x27;Nai Beauty Supply &amp; Salon</div></div>
+<div class="links"><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Book an appointment</a></nav>
+<div class="hero"><div><span class="loc">Bowling Green, KY</span><h1>K&#x27;Nai Beauty Supply &amp; Salon</h1><div class="tag">Look good, feel even better</div><p class="sans">Easy online booking, real photos of your work, and everything customers need in one place.</p>
+<a class="cta sans" href="#contact">Book an appointment</a></div><div class="art"><span class="sans">Your best photos go here</span></div></div>
 
-<section class="contact sans"><h2 style="font-family:Georgia,serif">Get in touch</h2><p>knaibeautysupply@gmail.com</p><span class="cta" style="display:inline-block;background:var(--c1);color:#fff;padding:14px 28px;border-radius:999px">Book an appointment</span></section>
+<section class="sans" id="services"><h2 class="serif">What we offer</h2><div class="grid"><div class="card"><div class="dot"></div><h3>Cuts &amp; styling</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Color &amp; highlights</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Treatments &amp; special occasions</h3><p>Tell customers what's included and how to book.</p></div></div></section>
+
+
+
+<section class="contact sans" id="contact"><h2 class="serif">Get in touch</h2><p>knaibeautysupply@gmail.com</p><a class="cta" href="mailto:knaibeautysupply@gmail.com">Book an appointment</a></section>
 <footer class="sans">Free concept mockup made for K&#x27;Nai Beauty Supply &amp; Salon by ALUX Automation. Sample layout only.</footer>
+<a class="cta mcta sans" href="#contact">Book an appointment</a>
 </body></html>
