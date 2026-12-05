@@ -1,86 +1,108 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Gloss Salon Cincinnati</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--c1:#4a2a5e;--c2:#efe3f6}
+:root{--c1:#4a2a5e;--c2:#efe3f6;--ink:#16161a;--mute:#5d5d66;--hf:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fffdf9}
-.sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-.serif{font-family:Georgia,serif}
-nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 64px;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid #eee}
-nav .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.logoimg{height:44px;width:auto;max-width:140px;object-fit:contain}
-nav .logo{font-size:24px;font-weight:700;color:var(--c1)}
-nav .links{display:flex;gap:28px;font-size:15px}
-nav .links a{color:#555;text-decoration:none}
-.btn,.cta{background:var(--c1);color:#fff;border-radius:999px;text-decoration:none;display:inline-block}
-nav .btn{padding:10px 20px;font-size:14px}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:72px 64px;background:linear-gradient(135deg,var(--c2),#fff 70%)}
-.hero h1{font-size:54px;line-height:1.05;color:var(--c1);margin-bottom:12px}
-.hero .tag{font-size:22px;color:#333;margin-bottom:12px;font-style:italic}
-.hero p{font-size:18px;color:#444;margin-bottom:28px;line-height:1.5}
-.hero .cta{padding:16px 30px;font-size:17px}
-.loc{display:inline-block;margin-bottom:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--c1);opacity:.8}
-.art{height:400px;border-radius:28px;background:radial-gradient(circle at 30% 30%,#fff 0 18%,transparent 19%),radial-gradient(circle at 75% 65%,var(--c2) 0 26%,transparent 27%),linear-gradient(160deg,var(--c1),#000a);box-shadow:0 30px 60px -25px #0006;position:relative;overflow:hidden}
-.art.photo{background:#ddd}
-.art img{width:100%;height:100%;object-fit:cover;display:block}
-.art span{position:absolute;bottom:18px;left:22px;color:#fffc;font-size:13px}
-.info{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:center;padding:22px 64px;background:var(--c1);color:#fff}
-.info div{display:flex;gap:10px;font-size:15px}
-.info b{opacity:.75;font-weight:600}
-section{padding:64px}
-h2{font-size:34px;color:var(--c1);margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:#fff;border:1px solid #eee;border-radius:20px;padding:28px}
-.card .dot{width:44px;height:44px;border-radius:12px;background:var(--c2);margin-bottom:16px}
-.card h3{font-size:20px;margin-bottom:8px}
-.card p{color:#666;font-size:15px;line-height:1.5}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
-.about p{font-size:18px;line-height:1.7;color:#333;max-width:760px}
-.why{background:var(--c2)}
-.why ul{list-style:none;display:grid;gap:12px;font-size:19px}
-.why li:before{content:"\2713  ";color:var(--c1);font-weight:700}
-.contact{text-align:center}
-.contact p{font-size:18px;color:#444;margin-bottom:20px}
-.contact .cta{padding:14px 28px}
-footer{padding:20px 20px 90px;text-align:center;font-size:12px;color:#888;border-top:1px solid #eee}
+html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+body{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink);background:#fcfbf8;line-height:1.55}
+h1,h2,h3,.logo{font-family:var(--hf);overflow-wrap:break-word;line-height:1.08}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}.narrow{max-width:780px}
+.concept{background:#111;color:#ddd;font-size:12px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+nav{position:sticky;top:0;z-index:20;background:#fcfbf8e6;backdrop-filter:blur(12px);border-bottom:1px solid #0000000d}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none}
+.logoimg{height:42px;width:auto;max-width:130px;object-fit:contain}
+.logo{font-size:23px;font-weight:700;color:var(--c1)}
+.links{display:flex;gap:30px;font-size:15px;font-weight:500}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--c1)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--c1);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 22px;font-size:15px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px -10px var(--c1)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px var(--c1)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff80;box-shadow:none}
+.hero{position:relative;min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;
+background:radial-gradient(1200px 600px at 85% 10%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 60%),radial-gradient(900px 500px at 0% 100%,#0006,transparent),linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 55%,#000));background-size:cover;background-position:center;}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff14 1px,transparent 1px);background-size:22px 22px;pointer-events:none;}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;width:100%;padding-top:72px;padding-bottom:72px}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;border:1px solid #ffffff4d;border-radius:999px;margin-bottom:22px;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(42px,6.4vw,82px);margin-bottom:18px;letter-spacing:-.01em}
+.hero .tag{font-family:var(--hf);font-size:clamp(20px,2.2vw,26px);opacity:.92;margin-bottom:14px;font-style:italic}
+.hero p{font-size:18px;opacity:.85;max-width:560px;margin-bottom:30px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:var(--c1)}
+.hero .btn.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff80;box-shadow:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:#ffffff1f;border:1px solid #ffffff33;padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.chip svg{width:15px;height:15px}
+.qcard{background:#ffffffeb;color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 40px 80px -30px #000a;backdrop-filter:blur(10px);display:grid;gap:18px}
+.qcard h3{font-size:22px;color:var(--c1)}
+.qi small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute)}.qi b{font-weight:600;overflow-wrap:anywhere}
+.qcard .btn{justify-content:center}
+section{padding:110px 0}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--c1);margin-bottom:12px}
+h2{font-size:clamp(32px,4vw,50px);margin-bottom:42px;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #0000000f;border-radius:22px;padding:32px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px #0005}
+.ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--c2);color:var(--c1);margin-bottom:20px}.ic svg{width:24px;height:24px}
+.card h3{font-size:22px;margin-bottom:8px}.card p{color:var(--mute);font-size:15px}
+.menu,.ba-sec{background:var(--c2)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 56px}
+.mrow{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px dashed #0000002e}
+.mrow b{font-family:var(--hf);font-size:21px}.mrow p{color:var(--mute);font-size:15px}
+.ghost{opacity:.55}
+.note{grid-column:1/-1;margin-top:18px;font-size:14px;color:var(--mute);font-style:italic}
+.ba{position:relative;height:460px;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -40px #0008}
+.ba-b,.ba-a{position:absolute;inset:0}.ba-a{clip-path:inset(0 0 0 var(--p))}
+.ba span{position:absolute;top:18px;background:#000a;color:#fff;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px}
+.ba-b span{left:18px}.ba-a span{right:18px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3}
+.ba-h{position:absolute;top:0;bottom:0;left:var(--p);width:4px;margin-left:-2px;background:#fff;z-index:2;pointer-events:none}
+.ba-h:after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:var(--c1);display:grid;place-items:center;font-size:20px;box-shadow:0 6px 20px #0005}
+.gal{columns:3;column-gap:16px}.gal img{width:100%;border-radius:18px;margin-bottom:16px;display:block;break-inside:avoid}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{padding:34px;border-radius:22px;background:#fff;border:1px solid #0000000f}
+.step span{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--c1);color:#fff;font-weight:700;margin-bottom:18px}
+.step h3{font-size:22px;margin-bottom:6px}.step p{color:var(--mute)}
+.about p{font-size:19px;color:#333}
+.why{background:var(--ink);color:#fff}.why h2{color:#fff}.why .kicker{color:var(--c2)}
+.why ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.why li{display:flex;gap:14px;align-items:flex-start;font-size:19px;padding:22px;border:1px solid #ffffff1f;border-radius:18px}
+.why li svg{flex:0 0 22px;height:22px;color:var(--c2)}
+.cta-band{text-align:center;color:#fff;background:linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 55%,#000))}
+.cta-band h2{color:#fff;margin-bottom:16px}.cta-band p{opacity:.85;margin-bottom:30px;font-size:18px;overflow-wrap:anywhere}
+.cta-band .btn{background:#fff;color:var(--c1)}
+footer{padding:34px 20px 100px;text-align:center;font-size:13px;color:var(--mute)}
 .mcta{display:none}
-html,body{overflow-x:hidden}
-h1,h2,h3,.logo{overflow-wrap:break-word}
-@media (max-width:860px){
-nav{padding:12px 20px;gap:12px}
-nav .links{display:none}
-nav .logo{font-size:20px;line-height:1.2;min-width:0}
-.logoimg{height:36px}
-nav .btn{flex-shrink:0;padding:9px 16px;font-size:13px}
-.hero{grid-template-columns:1fr;gap:28px;padding:36px 20px}
-.hero h1{font-size:38px}
-.hero .tag{font-size:19px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:900px){
+.wrap{padding:0 20px}nav .wrap{height:62px}.links{display:none}.logo{font-size:19px}.logoimg{height:34px}nav .btn{padding:10px 16px;font-size:13px;flex-shrink:0}
+.hero{min-height:auto}.hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:56px;padding-bottom:56px}
 .hero p{font-size:17px}
-.art{height:240px}
-.info{padding:18px 20px;flex-direction:column;align-items:flex-start;gap:8px}
-section{padding:44px 20px}
-h2{font-size:28px;margin-bottom:20px}
-.grid{grid-template-columns:1fr;gap:14px}
-.gal{grid-template-columns:1fr 1fr;gap:8px}
-.card{padding:22px}
-.why ul{font-size:17px}
-.contact p{font-size:16px;overflow-wrap:anywhere}
-.mcta{display:block;position:fixed;left:16px;right:16px;bottom:16px;z-index:6;text-align:center;padding:15px;font-size:16px;box-shadow:0 10px 30px -8px #0008}
+section{padding:72px 0}h2{margin-bottom:28px}
+.grid,.steps,.why ul,.mgrid{grid-template-columns:1fr}.gal{columns:2;column-gap:10px}.gal img{margin-bottom:10px}
+.ba{height:300px}
+.mcta{display:flex;justify-content:center;position:fixed;left:16px;right:16px;bottom:16px;z-index:30;padding:16px}
 }
-</style></head><body>
-<nav class="sans"><div class="brand"><div class="logo serif">Gloss Salon Cincinnati</div></div>
+</style></head><body class="no-js">
+<div class="concept">Free concept made for Gloss Salon Cincinnati by ALUX Automation &middot; sample layout, final version uses your real photos &amp; details</div>
+<nav><div class="wrap"><a class="brand" href="#top"><span class="logo">Gloss Salon Cincinnati</span></a>
 <div class="links"><a href="#services">Services</a><a href="#contact">Contact</a></div>
-<a class="btn" href="#contact">Book an appointment</a></nav>
-<div class="hero"><div><span class="loc">Cincinnati, OH</span><h1>Gloss Salon Cincinnati</h1><div class="tag">Look good, feel even better</div><p class="sans">Easy online booking, real photos of your work, and everything customers need in one place.</p>
-<a class="cta sans" href="#contact">Book an appointment</a></div><div class="art"><span class="sans">Your best photos go here</span></div></div>
+<a class="btn" href="#contact">Book an appointment</a></div></nav>
+<header class="hero" id="top"><div class="wrap"><div><div class="eyebrow">Cincinnati, OH</div><h1>Gloss Salon Cincinnati</h1><div class="tag">Look good, feel even better</div><p>Everything your customers need, beautifully presented and easy to use on any phone.</p>
+<div class="actions"><a class="btn" href="#contact">Book an appointment &rarr;</a><a class="btn ghost" href="#services">See services</a></div>
+</div>
+<div class="qcard rv"><h3>Plan your visit</h3><div class="qi"><small>Get in touch</small><b>GlossSalonCincy@gmail.com</b></div><a class="btn" href="mailto:GlossSalonCincy@gmail.com">Book an appointment</a></div></div></header>
+<section id="services"><div class="wrap"><div class="kicker rv">What we do</div><h2 class="rv">Services</h2><div class="grid"><div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 6.9H21l-5.4 4 2 7L12 15.8 6.4 20l2-7L3 8.9h6.6z"/></svg></div><h3>Cuts &amp; styling</h3></div><div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Color &amp; highlights</h3></div><div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v3M17 2v3M3 9h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Treatments &amp; special occasions</h3></div></div></div></section>
 
-<section class="sans" id="services"><h2 class="serif">What we offer</h2><div class="grid"><div class="card"><div class="dot"></div><h3>Cuts &amp; styling</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Color &amp; highlights</h3><p>Tell customers what's included and how to book.</p></div><div class="card"><div class="dot"></div><h3>Treatments &amp; special occasions</h3><p>Tell customers what's included and how to book.</p></div></div></section>
+
+<section><div class="wrap"><div class="kicker rv">How it works</div><h2 class="rv">Simple from start to finish</h2><div class="steps"><div class="step rv"><span>1</span><h3>Reach out</h3><p>Send a quick request from any phone.</p></div><div class="step rv"><span>2</span><h3>Pick a time</h3><p>Choose what works for you.</p></div><div class="step rv"><span>3</span><h3>Relax</h3><p>We take it from there.</p></div></div></div></section>
 
 
-
-<section class="contact sans" id="contact"><h2 class="serif">Get in touch</h2><p>GlossSalonCincy@gmail.com</p><a class="cta" href="mailto:GlossSalonCincy@gmail.com">Book an appointment</a></section>
-<footer class="sans">Free concept mockup made for Gloss Salon Cincinnati by ALUX Automation. Sample layout only.</footer>
-<a class="cta mcta sans" href="#contact">Book an appointment</a>
+<section class="cta-band" id="contact"><div class="wrap narrow"><h2 class="rv">Ready when you are</h2><p class="rv">GlossSalonCincy@gmail.com</p><a class="btn rv" href="mailto:GlossSalonCincy@gmail.com">Book an appointment &rarr;</a></div></section>
+<footer>&copy; Gloss Salon Cincinnati &middot; Concept website by ALUX Automation. Sample layout only.</footer>
+<a class="btn mcta" href="#contact">Book an appointment</a>
+<script>document.body.classList.remove('no-js');var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){o.observe(el)});</script>
 </body></html>
